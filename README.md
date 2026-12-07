@@ -1,8 +1,8 @@
 ## Demo
 
-![MagnetLens Inline Search & Preview Demo](https://streamlink.cloud/Assets/Video/extension.mp4)
+![MagnetLens Inline Search & Preview Demo](https://streamlink.cloud/Assets/Video/extension.gif)
 
-![How to Install MagnetLens in Chrome(https://streamlink.cloud/Assets/Video/install.mp4))
+![How to Install MagnetLens in Chrome( https://streamlink.cloud/Assets/Video/install.gif )
 
 1. Visit the GitHub repository at [R97Labs/MagnetLens](https://github.com/R97Labs/MagnetLens).
 2. Click the green **Code** button and select **Download ZIP**.

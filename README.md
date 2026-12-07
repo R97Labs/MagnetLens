@@ -1,3 +1,9 @@
+## Demo
+https://github.com/user-attachments/assets/5a9360d1-9e83-4412-904d-251d08983aa4
+## How to Install
+https://github.com/user-attachments/assets/fd8af052-8adb-4b8d-ab58-169f4061b8c3
+
+
 ## Privacy & Network Usage
 This extension is completely open-source and does not collect, store, or transmit any personal telemetry, analytics, or tracking data.
 All operations happen locally in your browser, with the following functional exceptions:

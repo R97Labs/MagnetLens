@@ -1,6 +1,6 @@
 ## Demo
 
-![MagnetLens Inline Search & Preview Demo](https://streamlink.cloud/Assets/Video/extension.gif)
+![MagnetLens Inline Search & Preview Demo] (https://streamlink.cloud/Assets/Video/extension.gif)
 
 ![How to Install MagnetLens in Chrome( https://streamlink.cloud/Assets/Video/install.gif )
 

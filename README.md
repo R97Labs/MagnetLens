@@ -1,14 +1,3 @@
-## Demo
-
-![MagnetLens Inline Search & Preview Demo] (https://streamlink.cloud/Assets/Video/extension.gif)
-
-![How to Install MagnetLens in Chrome( https://streamlink.cloud/Assets/Video/install.gif )
-
-1. Visit the GitHub repository at [R97Labs/MagnetLens](https://github.com/R97Labs/MagnetLens).
-2. Click the green **Code** button and select **Download ZIP**.
-3. Extract the downloaded ZIP file and load it via `chrome://extensions` with **Developer mode** enabled.
-
-
 ## Privacy & Network Usage
 This extension is completely open-source and does not collect, store, or transmit any personal telemetry, analytics, or tracking data.
 All operations happen locally in your browser, with the following functional exceptions:
